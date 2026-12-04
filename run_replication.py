@@ -10,7 +10,7 @@ from scipy import stats
 import statsmodels.api as sm
 
 ROOT = Path(__file__).resolve().parent
-CODE = ROOT / 'code'
+CODE = ROOT
 DATA = CODE / 'IB9Y8 (2026) Group Project (DATA).xlsx'
 OUT = ROOT / 'replicated_results'
 OUT.mkdir(exist_ok=True)
