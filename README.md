@@ -26,15 +26,15 @@ Baker and Wurgler's (2006) investor sentiment index, orthogonalised on macro ind
 ## Repository structure
 
 ```
-├── Asset Pricing Final Report.pdf   # final report
-├── run_replication.py               # one-command replication of Tables 1–4
-├── requirements.txt                 # tested package versions
-├── code/
-│   ├── construct_factor.py          # builds SENT_TIMED (Table 1)
-│   ├── part5_premium.py             # premium / alpha tests (Table 2)
-│   ├── 6. Pricing python.py         # two-pass pricing tests (Tables 3–4)
-│   └── IB9Y8 (2026) Group Project (DATA).xlsx   # course-supplied dataset
-└── reference_outputs/               # original factor series and results workbooks
+├── README.md
+├── Asset Pricing Final Report.pdf           # final report
+├── run_replication.py                       # one-command replication of Tables 1–4
+├── requirements.txt                         # tested package versions
+├── construct_factor.py                      # builds SENT_TIMED (Table 1)
+├── part5_premium.py                         # premium / alpha tests (Table 2)
+├── 6. Pricing python.py                     # two-pass pricing tests (Tables 3–4)
+├── IB9Y8 (2026) Group Project (DATA).xlsx   # course-supplied dataset
+└── Table 2.xlsx, part6_tables.xlsx, sentiment_factor.csv   # original group results, for comparison
 ```
 
 ## How to run
