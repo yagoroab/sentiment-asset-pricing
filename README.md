@@ -5,7 +5,13 @@ An empirical test of whether a sentiment-timed factor earns a premium beyond the
 Group project for **IB9Y8 Asset Pricing**, MSc Finance, Warwick Business School (2026/27).
 Team: Yashraj Jhala, Patrick Lambert, Sever Popeia, William Masterson, Yago Roa.
 
+**My contribution:** I built the factor construction (SENT_TIMED from the 3×3 sorted portfolios) and the replication package (`run_replication.py`), and co-wrote the report.
+
 📄 **[Read the full report](Asset%20Pricing%20Final%20Report.pdf)**
+
+![Growth of $1 in SENT_TIMED vs. the untimed spread, 1971–2024](sent_timed_growth.svg)
+
+*Timing the safe-minus-prone spread with lagged sentiment turns a flat strategy ($1 → $0.84) into one that compounds to about $8.9 over 54 years, before costs. Most of that return is explained by HML and RMW exposure (see Key findings).*
 
 ## The idea
 
